@@ -121,6 +121,7 @@ This list is designed to help you quickly find and compare tools, reducing the t
     1. [Runtime Application Self-Protection by rapid7](https://www.rapid7.com/fundamentals/runtime-application-self-protection/)
     2. [Jumpstarting your devsecops - Pipeline with IAST and RASP](https://2018.appsec.eu/presos/DevOps_Jumpstarting-Your-DevSecOps_Jeff-Williams_AppSecEU2018.pdf)
   - Security Audit
+    1. [EU CRA Article 14 vulnerability & incident reporting clock](https://cyberresilienceactdirectory.com/tools/article-14-clock)
   - Security Monitor
     1. IAST(Interactive Application Security Testing)
        - [IAST levels defined by OWASP](https://github.com/OWASP/www-project-devsecops-verification-standard/blob/main/document/TEST-003-Interactive-Application-Security-Testing-IAST.md)
