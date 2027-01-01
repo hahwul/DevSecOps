@@ -1,0 +1,7 @@
+# Install yamlfix.
+setup [brew]:
+    brew install yamlfix
+
+# Format the GitHub Actions workflows.
+fix [yamlfix]:
+    yamlfix .github/workflows/*
